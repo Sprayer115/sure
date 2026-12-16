@@ -196,6 +196,16 @@ class RedbarkItemsControllerTest < ActionDispatch::IntegrationTest
     assert_select "input#sync_start_date_#{@redbark_account.id}[name='account_extras[#{@redbark_account.id}][sync_start_date]'][value='#{stored_date}']"
   end
 
+  test "setup_accounts pre-fills the default history window when no date is stored" do
+    assert_nil @redbark_account.sync_start_date, "precondition: the account has no stored sync_start_date"
+    RedbarkItem::AccountFlow.any_instance.stubs(:fetch_accounts).returns([])
+
+    get setup_accounts_redbark_item_url(@redbark_item)
+
+    default_date = RedbarkAccount::DEFAULT_INITIAL_HISTORY_DAYS.days.ago.to_date
+    assert_select "input#sync_start_date_#{@redbark_account.id}[value='#{default_date}']"
+  end
+
   test "setup offers Depository first for each account, and leaves out a skipped one" do
     RedbarkItem::AccountFlow.any_instance.stubs(:fetch_accounts).returns([])
     skipped = @redbark_item.redbark_accounts.create!(redbark_account_id: "rb_skipped", name: "Skipped Saver", currency: "AUD", ignored: true)
