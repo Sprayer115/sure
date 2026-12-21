@@ -167,5 +167,6 @@ ca:
     complete_account_setup:
       all_skipped: S'han omès tots els comptes. No s'ha creat cap compte.
       creation_failed: 'No s''han pogut crear els comptes: %{error}'
+      creation_failed_count: "No s'han pogut crear %{count} compte(s)."
       no_accounts: No hi ha comptes per configurar.
       success: S'han creat correctament %{count} compte(s).

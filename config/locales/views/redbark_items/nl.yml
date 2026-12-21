@@ -167,5 +167,6 @@ nl:
     complete_account_setup:
       all_skipped: "Alle accounts zijn overgeslagen. Er zijn geen accounts aangemaakt."
       creation_failed: "Aanmaken van accounts mislukt: %{error}"
+      creation_failed_count: "%{count} account(s) konden niet worden aangemaakt."
       no_accounts: "Geen accounts om in te stellen."
       success: "%{count} account(s) aangemaakt."

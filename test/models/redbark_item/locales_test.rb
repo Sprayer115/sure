@@ -13,6 +13,7 @@ class RedbarkItem::LocalesTest < ActiveSupport::TestCase
     link_existing_account.no_api_token setup_accounts.no_api_token link_accounts.no_api_token
     setup_required.setup_steps setup_required.setup_step_1_html setup_required.setup_step_2_html
     setup_required.setup_step_3 setup_required.setup_step_4
+    complete_account_setup.creation_failed_count
   ].freeze
 
   ORPHANED_KEYS = %w[
@@ -44,6 +45,9 @@ class RedbarkItem::LocalesTest < ActiveSupport::TestCase
     assert_equal "La clave API de Redbark no está configurada. Configúrala en Ajustes.", I18n.t("redbark_items.link_accounts.no_api_token", locale: :es)
     assert_equal "Busca la sección de <strong>Redbark</strong>", I18n.t("redbark_items.setup_required.setup_step_2_html", locale: :es)
     assert_equal "Trag deinen Redbark-API-Key ein", I18n.t("redbark_items.setup_required.setup_step_3", locale: :de)
+    assert_equal "No se pudo crear 1 cuenta.", I18n.t("redbark_items.complete_account_setup.creation_failed_count", count: 1, locale: :es)
+    assert_equal "No se pudieron crear 3 cuentas.", I18n.t("redbark_items.complete_account_setup.creation_failed_count", count: 3, locale: :es)
+    assert_equal "3 Konto/Konten ließen sich nicht anlegen.", I18n.t("redbark_items.complete_account_setup.creation_failed_count", count: 3, locale: :de)
   end
 
   private

@@ -4,6 +4,7 @@ de:
     complete_account_setup:
       all_skipped: Alle Konten wurden übersprungen. Es wurde keins angelegt.
       creation_failed: 'Die Konten ließen sich nicht anlegen: %{error}'
+      creation_failed_count: "%{count} Konto/Konten ließen sich nicht anlegen."
       no_accounts: Keine Konten einzurichten.
       success: "%{count} Konto/Konten angelegt."
     create:

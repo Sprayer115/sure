@@ -189,5 +189,6 @@ id:
     complete_account_setup:
       all_skipped: "Semua rekening dilewati. Tidak ada rekening yang dibuat."
       creation_failed: "Gagal membuat rekening: %{error}"
+      creation_failed_count: "%{count} rekening tidak dapat dibuat."
       no_accounts: "Tidak ada rekening untuk diatur."
       success: "Berhasil membuat %{count} rekening."

@@ -167,5 +167,6 @@ pt-BR:
     complete_account_setup:
       all_skipped: Todas as contas foram ignoradas. Nenhuma conta foi criada.
       creation_failed: "Falha ao criar as contas: %{error}"
+      creation_failed_count: "Não foi possível criar %{count} conta(s)."
       no_accounts: Nenhuma conta para configurar.
       success: "%{count} conta(s) criada(s) com sucesso."

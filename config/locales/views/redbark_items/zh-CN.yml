@@ -179,5 +179,6 @@ zh-CN:
     complete_account_setup:
       all_skipped: "已跳过所有账户。未创建任何账户。"
       creation_failed: "创建账户失败：%{error}"
+      creation_failed_count: "%{count} 个账户无法创建。"
       no_accounts: "没有需要设置的账户。"
       success: "已成功创建 %{count} 个账户。"

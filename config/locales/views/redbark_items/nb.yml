@@ -169,5 +169,6 @@ nb:
     complete_account_setup:
       all_skipped: Alle kontoer ble hoppet over. Ingen kontoer ble opprettet.
       creation_failed: 'Kunne ikke opprette kontoer: %{error}'
+      creation_failed_count: "%{count} konto(er) kunne ikke opprettes."
       no_accounts: Ingen kontoer å sette opp.
       success: '%{count} konto(er) ble opprettet.'

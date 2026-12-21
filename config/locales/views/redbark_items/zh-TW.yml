@@ -167,5 +167,6 @@ zh-TW:
     complete_account_setup:
       all_skipped: 已跳過所有帳戶。未建立任何帳戶。
       creation_failed: 建立帳戶失敗：%{error}
+      creation_failed_count: "有 %{count} 個帳戶無法建立。"
       no_accounts: 沒有需要設定的帳戶。
       success: 已成功建立 %{count} 個帳戶。

@@ -173,5 +173,6 @@ ru:
     complete_account_setup:
       all_skipped: Все счета были пропущены. Счета не были созданы.
       creation_failed: 'Не удалось создать счета: %{error}'
+      creation_failed_count: "Не удалось создать счетов: %{count}."
       no_accounts: Нет счетов для настройки.
       success: 'Успешно создано счетов: %{count}.'

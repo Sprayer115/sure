@@ -167,5 +167,6 @@ tr:
     complete_account_setup:
       all_skipped: Tüm hesaplar atlandı. Hiçbir hesap oluşturulmadı.
       creation_failed: 'Hesaplar oluşturulamadı: %{error}'
+      creation_failed_count: "%{count} hesap oluşturulamadı."
       no_accounts: Ayarlanacak hesap yok.
       success: '%{count} hesap başarıyla oluşturuldu.'

@@ -173,5 +173,6 @@ uk:
     complete_account_setup:
       all_skipped: Усі рахунки пропущено. Жодного рахунку не створено.
       creation_failed: 'Не вдалося створити рахунки: %{error}'
+      creation_failed_count: "Не вдалося створити рахунків: %{count}."
       no_accounts: Немає рахунків для налаштування.
       success: 'Успішно створено рахунків: %{count}.'

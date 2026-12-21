@@ -4,6 +4,7 @@ fr:
     complete_account_setup:
       all_skipped: Tous les comptes ont été ignorés. Aucun compte n'a été créé.
       creation_failed: 'Impossible de créer les comptes : %{error}'
+      creation_failed_count: "Impossible de créer %{count} compte(s)."
       no_accounts: Aucun compte à configurer.
       success: "%{count} compte(s) créé(s) avec succès."
     create:

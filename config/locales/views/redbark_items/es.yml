@@ -167,6 +167,9 @@ es:
     complete_account_setup:
       all_skipped: "Se omitieron todas las cuentas. No se creó ninguna cuenta."
       creation_failed: "No se pudieron crear las cuentas: %{error}"
+      creation_failed_count:
+        one: "No se pudo crear %{count} cuenta."
+        other: "No se pudieron crear %{count} cuentas."
       no_accounts: "No hay cuentas para configurar."
       success:
         one: "Se creó correctamente %{count} cuenta."
